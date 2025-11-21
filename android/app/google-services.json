@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "892513876662",
+    "project_id": "caresync-111ee",
+    "storage_bucket": "caresync-111ee.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:892513876662:android:d79e15911636e2b65a8417",
+        "android_client_info": {
+          "package_name": "com.caresync.caresync"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA-fNtIaMaBmSul4TWLCm0TIc_33KP6slM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
